@@ -11,43 +11,43 @@ for contributors and maintainers.
 
 ## Table of Contents
 
-- [Code of Conduct](#book-code-of-conduct)
-- [Asking Questions](#bulb-asking-questions)
-- [Opening an Issue](#inbox_tray-opening-an-issue)
-- [Feature Requests](#jigsaw-feature-requests)
-- [Triage of Issues](#label-triage-of-issues)
-- [Submitting Pull Requests](#gift-submitting-pull-requests)
-- [Writing Commit Messages](#memo-writing-commit-messages)
-- [Code Review](#white_check_mark-code-review)
-- [Coding Style](#recycle-coding-style)
-- [Certificate of Origin](#medal_sports-certificate-of-origin)
-- [Credits](#pray-credits)
+- [Code of Conduct](#code-of-conduct)
+- [Asking Questions](#asking-questions)
+- [Opening an Issue](#opening-an-issue)
+- [Feature Requests](#feature-requests)
+- [Triage of Issues](#triage-of-issues)
+- [Submitting Pull Requests](#submitting-pull-requests)
+- [Writing Commit Messages](#writing-commit-messages)
+- [Code Review](#code-review)
+- [Coding Style](#coding-style)
+- [Certificate of Origin](#certificate-of-origin)
+- [Credits](#credits)
 
-## :book: Code of Conduct
+## Code of Conduct
 
 Please review our [Code of Conduct](https://github.com/whisperpine/.github/blob/main/CODE_OF_CONDUCT.md).
 It is in effect at all times.
 We expect it to be honored by everyone who contributes to this project.
 
-## :bulb: Asking Questions
+## Asking Questions
 
 See our [Support Guide](https://github.com/whisperpine/.github/blob/main/SUPPORT.md).
 In short, GitHub issues are not the appropriate place
 to debug your specific project,
 but should be reserved for filing bugs and feature requests.
 
-## :inbox_tray: Opening an Issue
+## Opening an Issue
 
 Before [creating an issue](https://help.github.com/en/github/managing-your-work-on-github/creating-an-issue),
 check if you are using the latest version of the project.
 If you are not up-to-date, see if updating fixes your issue first.
 
-### :shield: Reporting Security Issues
+### Reporting Security Issues
 
 Review our [Security Policy](https://github.com/whisperpine/.github/blob/main/SECURITY.md).
 **Do not** file a public issue for security vulnerabilities.
 
-### :bug: Bug Reports and Other Issues
+### Bug Reports and Other Issues
 
 A great way to contribute to the project is to send a detailed issue
 when you encounter a problem.
@@ -76,7 +76,7 @@ and screenshots (if applicable).
 Especially put code blocks and console outputs in backticks (```).
 This improves readability.
 
-## :jigsaw: Feature Requests
+## Feature Requests
 
 Feature requests are welcome!
 While we will consider all requests, we cannot guarantee your request will be accepted.
@@ -97,13 +97,13 @@ for us to begin a productive conversation.
 and how it relates to existing features.
 Include implementation details if possible.
 
-## :label: Triage of Issues
+## Triage of Issues
 
 You can triage issues which may include reproducing bug reports or asking for
 additional information, such as version numbers or reproduction instructions.
 Any help you can provide to quickly resolve an issue is very much appreciated!
 
-## :gift: Submitting Pull Requests
+## Submitting Pull Requests
 
 We **love** pull requests!
 Before [forking the repo](https://help.github.com/en/github/getting-started-with-github/fork-a-repo)
@@ -158,7 +158,7 @@ please push another commit to fix it.
 - When writing comments, use properly constructed sentences, including punctuation.
 - Use spaces, not tabs.
 
-## :memo: Writing Commit Messages
+## Writing Commit Messages
 
 Please adhere to
 [Conventional Commits 1.0.0](https://www.conventionalcommits.org/)
@@ -166,7 +166,7 @@ initiative when the current repository adheres to.
 This should be the case by default,
 and exceptions are only for historical reasons.
 
-## :white_check_mark: Code Review
+## Code Review
 
 - **Review the code, not the author.**
 Look for and suggest improvements without disparaging or insulting the author.
@@ -178,7 +178,7 @@ remember that you are not your code. Do not take code review personally.
 No one writes bugs on purpose. Do your best, and learn from your mistakes.
 - Kindly note any violations to the guidelines specified in this document.
 
-## :recycle: Coding Style
+## Coding Style
 
 Consistency is the most important.
 Following the existing style, formatting, and naming conventions
@@ -196,7 +196,7 @@ If in doubt, please ask or search the codebase for something similar.
 
 When possible, style and format will be enforced with a linter.
 
-## :medal_sports: Certificate of Origin
+## Certificate of Origin
 
 [Developer's Certificate of Origin 1.1](https://developercertificate.org/)
 
@@ -227,7 +227,7 @@ By making a contribution to this project, I certify that:
 If you are reading this, bravo dear user and (hopefully) contributor
 for making it this far! You are awesome. :100:
 
-## :pray: Credits
+## Credits
 
 Written by [@whisperpine](https://github.com/whisperpine).
 

@@ -2,7 +2,7 @@
 
 Need help getting started or using a project? Here's how.
 
-## How to get help
+## How to Get Help
 
 Generally, we do not use GitHub as a support forum.
 For any usage questions that are not specific to the project itself,
@@ -28,7 +28,7 @@ Provide code samples, but **do not** attach your entire project
 for someone else to debug.
 Review our [contributing guidelines](https://github.com/whisperpine/.github/blob/master/CONTRIBUTING.md).
 
-## What NOT to do
+## What NOT to Do
 
 Please **do not** do any the following:
 

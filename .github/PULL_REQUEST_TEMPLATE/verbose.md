@@ -1,6 +1,6 @@
 ## Objective
 
-*Describe the objective or issue this PR addresses.*\
+*Describe the objective or issue this PR addresses.*
 *Use [closing pattern](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) to close an issue (for example "Close #xxx").*
 
 ## Solution
@@ -9,17 +9,17 @@
 
 ## Testing
 
-*Did you test these changes? If so, how?*\
+*Did you test these changes? If so, how?*
 *How can other people (reviewers) test your changes?*
 
 ## Screenshots
 
-*This section is optional.*\
+*This section is optional.*
 *If you find it's unnecessary to post screenshots, delete this section.*
 
 ## Migration Guide
 
-*This section is optional.*\
+*This section is optional.*
 *If there are no breaking changes, delete this section.*
 
 ## Checklist
