@@ -1,3 +1,11 @@
+## Set default behavior to never normalize line endings.
 * text=auto eol=lf
 
+# Include markdown in repository statistics.
 *.md linguist-detectable=true
+# Remove commit-msg hook from repo statistics.
+scripts/commit-msg.sh -linguist-detectable
+# Remove flake.nix from repo statistics.
+flake.nix -linguist-detectable
+# Remove .envrc from repo statistics.
+.envrc -linguist-detectable
