@@ -7,15 +7,24 @@ on:
     branches:
       - main
 
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   typos:
     name: spell check with typos
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
       - uses: cachix/install-nix-action@v31
       - name: Run typos command
-        shell: nix shell nixpkgs#typos --quiet --command bash {0}
+        shell: nix shell --inputs-from . nixpkgs#typos --quiet --command bash {0}
         run: typos --hidden --exclude .git --format brief
 
   cocogitto:
@@ -25,9 +34,11 @@ jobs:
     if: github.ref == 'refs/heads/main'
     steps:
       - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
       - uses: cachix/install-nix-action@v31
       - name: Check the latest commit message
-        shell: nix shell nixpkgs#cocogitto --quiet --command bash {0}
+        shell: nix shell --inputs-from . nixpkgs#cocogitto --quiet --command bash {0}
         run: cog check HEAD..HEAD
 
   rumdl:
@@ -35,7 +46,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
       - uses: cachix/install-nix-action@v31
       - name: Run rumdl command
-        shell: nix shell nixpkgs#rumdl --quiet --command bash {0}
+        shell: nix shell --inputs-from . nixpkgs#rumdl --quiet --command bash {0}
         run: rumdl check .
+
+  zizmor:
+    name: lint github actions by zizmor
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@v31
+      - name: Run zizmor command
+        shell: nix shell --inputs-from . nixpkgs#zizmor --quiet --command bash {0}
+        run: zizmor --persona=pedantic .github
