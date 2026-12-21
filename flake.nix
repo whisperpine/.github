@@ -26,6 +26,7 @@
               rumdl # markdown linter
               typos # check misspelling
               cocogitto # conventional commit toolkit
+              zizmor # lint github actions
               prek # better pre-commit
             ];
             # The shell script executed when the environment is activated.
